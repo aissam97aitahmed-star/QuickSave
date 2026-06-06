@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "QuickSave",
+  "version": "1.0.0",
+  "description": "Save links and notes from any webpage to your Laravel dashboard.",
+  "permissions": ["tabs", "storage"],
+  "host_permissions": [
+    "https://quicksave.onlinetoolspro.net/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LinkVault"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

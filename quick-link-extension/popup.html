@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quick Link Saver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="popup-shell">
+    <section class="hero">
+      <p class="eyebrow">Quick Link Saver</p>
+      <h1>Save the page you're viewing</h1>
+      <p class="hero-copy">Keep important links and notes in one place from a clean, modern popup.</p>
+    </section>
+
+    <section class="panel auth-panel" id="authPanel">
+      <div class="panel-head">
+        <h2>Account</h2>
+        <button id="logoutBtn" class="ghost-btn hidden" type="button">Logout</button>
+      </div>
+
+      <div id="loginForm" class="form-stack">
+        <label class="field">
+          <span>Email</span>
+          <input id="email" type="email" placeholder="you@example.com">
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input id="password" type="password" placeholder="Enter your password">
+        </label>
+
+        <button id="loginBtn" class="primary-btn" type="button">Login</button>
+
+        <p id="authMessage" class="inline-message hidden" role="status"></p>
+
+        <p class="helper-copy">
+          New user?
+          <button id="registerBtn" class="inline-link-btn" type="button">Create account</button>
+        </p>
+      </div>
+
+      <div id="loggedInState" class="logged-in hidden">
+        <div class="status-badge">Connected</div>
+        <p class="status-copy">You're logged in. The save form is ready to use.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Save Current Page</h2>
+      </div>
+
+      <div class="form-stack">
+        <label class="field">
+          <span>Title</span>
+          <input id="title" type="text" placeholder="Page title">
+        </label>
+
+        <label class="field">
+          <span>Note</span>
+          <textarea id="note" placeholder="Add a quick note..."></textarea>
+        </label>
+
+        <button id="saveBtn" class="primary-btn" type="button">Save Link</button>
+      </div>
+    </section>
+
+    <section id="dashboardPanel" class="panel hidden">
+      <div class="panel-head">
+        <h2>View Your Links</h2>
+      </div>
+
+      <p class="status-copy">Your link was saved. Open the Laravel web app to login and see all saved links in the dashboard.</p>
+      <button id="dashboardBtn" class="secondary-btn" type="button">Open Web Dashboard</button>
+    </section>
+
+    <p id="message" class="message" role="status"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
